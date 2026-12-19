@@ -113,7 +113,7 @@ arguments. For example:
 
       import akismet
 
-      client = akismet.AyncClient()
+      client = akismet.AsyncClient()
       if not await client.verify_key(key_to_test, url_to_test):
           # The key/URL were invalid.
 

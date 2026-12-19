@@ -28,7 +28,7 @@ def anyio_backend() -> str:
 @pytest.fixture
 def akismet_common_kwargs() -> dict:
     """
-    Return the common set of base arguments neded for most Akismet API calls.
+    Return the common set of base arguments needed for most Akismet API calls.
 
     """
     return {"user_ip": "127.0.0.1"}

@@ -221,7 +221,7 @@ def _handle_check_response(response: httpx.Response) -> CheckResponse:
 
 def _handle_submit_response(endpoint: str, response: httpx.Response) -> bool:
     """
-    Proces the response from a submit (ham/spam) request.
+    Process the response from a submit (ham/spam) request.
 
     """
     if response.text == _SUBMISSION_RESPONSE:
